@@ -1,12 +1,12 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "UPI Balai Bahasa PTESOL schedule watcher and dashboard",
   "homepage": "https://github.com/DikDns/upi-ptesol-watch",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/DikDns/upi-ptesol-watch/releases/download/v0.1.0/upi-ptesol-watch-x86_64-pc-windows-msvc.zip",
-      "hash": "3168fdc7fd1c4ad775d53367c2e007d1c6a8a5c25b760b825710289b821acff8"
+      "url": "https://github.com/DikDns/upi-ptesol-watch/releases/download/v0.2.0/upi-ptesol-watch-x86_64-pc-windows-msvc.zip",
+      "hash": "40c2020393ee7131d24e697a4da3a60a10be7dd2d1bf108e84795ea627908edc"
     }
   },
   "bin": [
